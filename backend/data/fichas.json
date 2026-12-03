@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1733000000001",
+    "code": "MAT-001",
+    "date": "2026-11-28",
+    "names": "Paciente Prueba Uno",
+    "lastnames": "Demo Maternaly",
+    "contact": "demo1@ejemplo.test"
+  },
+  {
+    "id": "1733000000002",
+    "code": "MAT-002",
+    "date": "2026-12-01",
+    "names": "Paciente Prueba Dos",
+    "lastnames": "Demo Maternaly",
+    "contact": "demo2@ejemplo.test"
+  },
+  {
+    "id": "1796144087232",
+    "code": "MAT-003",
+    "date": "2026-12-01",
+    "names": "Paciente Prueba",
+    "lastnames": "Tres Demo Maternaly",
+    "contact": "demo3@ejemplo.test"
+  }
+]
